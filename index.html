@@ -1,159 +1,125 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
+
   <meta charset="utf-8">
-  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
-  <!-- Replace the content tag with appropriate information -->
-  <meta name="description" content="Movie genre classification is an active research area in machine learning; however, the content of movies can vary widely within a single genre label. We expand these ‘coarse’ genre labels by identifying ‘fine-grained’ contextual relationships within the multi-modal content of videos. ">
-  <meta property="og:title" content="Rethinking genre classification with fine grained semantic clustering"/>
-  <meta property="og:description" content="Movie genre classification is an active research area in machine learning; however, the content of movies can vary widely within a single genre label. We expand these ‘coarse’ genre labels by identifying ‘fine-grained’ contextual relationships within the multi-modal content of videos. "/>
-  <meta property="og:url" content="https://andrewjohngilbert.github.io/Rethinking_genre/"/>
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
-  <meta property="og:image" content="assets/teaser_fixed.png" />
-  <meta property="og:image:width" content="1200"/>
-  <meta property="og:image:height" content="630"/>
-
-
-  <meta name="twitter:title" content="Rethinking genre classification with fine grained semantic clustering">
-  <meta name="twitter:description" content="Movie genre classification is an active research area in machine learning; however, the content of movies can vary widely within a single genre label. We expand these ‘coarse’ genre labels by identifying ‘fine-grained’ contextual relationships within the multi-modal content of videos. ">
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
-  <meta name="twitter:image" content="static/images/your_twitter_banner_image.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <!-- Keywords for your paper to be indexed by-->
-  <meta name="keywords" content="KEYWORDS SHOULD BE PLACED HERE">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-
   <title>Rethinking genre classification with fine grained semantic clustering</title>
-  <link rel="icon" type="image/x-icon" href="static/images/favicon-32x32.png">
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
-  rel="stylesheet">
+  <meta name="description" content="Movie genre classification is an active research area in machine learning; however, the content of movies can vary widely within a single genre label. We expand these ‘coarse’ genre labels by identifying ‘fine-grained’ contextual relationships within the multi-modal content of videos.">
+  <meta name="author" content="Ed Fish, Jon Weinbren, Andrew Gilbert">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/Rethinking_genre/">
 
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/Rethinking_genre/">
+  <meta property="og:title" content="Rethinking genre classification with fine grained semantic clustering">
+  <meta property="og:description" content="Movie genre classification is an active research area in machine learning; however, the content of movies can vary widely within a single genre label. We expand these ‘coarse’ genre labels by identifying ‘fine-grained’ contextual relationships within the multi-modal content of videos.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/Rethinking_genre/assets/RethinkingGenre_teaser.png">
+  <meta property="og:image:width" content="518">
+  <meta property="og:image:height" content="269">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rethinking genre classification with fine grained semantic clustering">
+  <meta name="twitter:description" content="Movie genre classification is an active research area in machine learning; however, the content of movies can vary widely within a single genre label. We expand these ‘coarse’ genre labels by identifying ‘fine-grained’ contextual relationships within the multi-modal content of videos.">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/Rethinking_genre/assets/RethinkingGenre_teaser.png">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Rethinking genre classification with fine grained semantic clustering">
+  <meta name="citation_author" content="Ed Fish">
+  <meta name="citation_author" content="Jon Weinbren">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_publication_date" content="2021">
+  <meta name="citation_conference_title" content="IEEE International Conference on Image Processing (ICIP)">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/Rethinking_genre/assets/icip21_ed_fish_rethinking_genre_classification.pdf">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Rethinking genre classification with fine grained semantic clustering",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Ed Fish"
+      },
+      {
+        "@type": "Person",
+        "name": "Jon Weinbren"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      }
+    ],
+    "datePublished": "2021",
+    "url": "https://andrewjohngilbert.github.io/Rethinking_genre/",
+    "description": "Movie genre classification is an active research area in machine learning; however, the content of movies can vary widely within a single genre label. We expand these ‘coarse’ genre labels by identifying ‘fine-grained’ contextual relationships within the multi-modal content of videos.",
+    "image": "https://andrewjohngilbert.github.io/Rethinking_genre/assets/RethinkingGenre_teaser.png",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "IEEE International Conference on Image Processing (ICIP)"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="static/images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-  <link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <link rel="stylesheet" href="static/css/project.css">
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
+  <script defer src="static/js/project.js"></script>
 </head>
-<body>
+<body class="project-page">
 
-
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">Rethinking genre classification with fine grained semantic clustering</h1>
-            <div class="is-size-5 publication-authors">
-              <!-- Paper authors -->
-              <span class="author-block">
-                <a href="https://ed-fish.github.io/" target="_blank">Ed Fish</a><sup></sup>,</span>
-                <span class="author-block">
-                    <a href="https://www.linkedin.com/in/jonweinbren/" target="_blank"> Jon Weinbren </a><sup></sup>,</span>
-                  <span class="author-block">
-                    <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a><sup></sup>,</span>
-                   </div>
-
-                  <div class="is-size-5 publication-authors">
-                    <span class="author-block">Unviersity of Surrey<br>IEEE International Conference on Image Processing (ICIP), 2021</span>
-                
-                  </div>
-
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- Arxiv PDF link -->
-                      <span class="link-block">
-                        <a href="https://andrewjohngilbert.github.io/Rethinking_genre/assets/icip21_ed_fish_rethinking_genre_classification.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
-
-                    <!-- Supplementary PDF link -->
-<!--                  <span class="link-block">
-                      <a href="static/pdfs/supplementary_material.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Supplementary</span>
-                    </a>
-                  </span>
--->  
-                  <!-- Github link -->
-              <!--    <span class="link-block">
-                    <a href="https://github.com/YOUR REPO HERE" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-              -->
-
-                
-            </div>
-          </div>
-        </div>
-      </div>
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
     </div>
   </div>
-</section>
 
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
-    <div class="hero-body">
-      <img src="assets/RethinkingGenre_teaser.png">
-      <h2 class="subtitle has-text-centered">
-        We expand these ‘coarse’ genre labels by identifying ‘fine-grained’ contextual relationships within the multi-modal content of videos. By leveraging pretrained ‘expert’ networks, we learn the influence of different combinations of modes for multi-label genre classification.
-      </h2>
-    </div>
-  </div>
-</section>
-<!-- End teaser video -->
-
-<!-- Youtube video -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
+  <main>
+  <header class="project-header">
     <div class="container">
-      <!-- Paper video. -->
-      <h2 class="title is-3">Video Presentation</h2>
-      <div class="columns is-centered has-text-centered">
-        <div class="column is-four-fifths">
-          
-          <div class="publication-video">
-            <!-- Youtube embed code here -->
-            <iframe src="https://www.youtube.com/embed/cVi7sn9IWjo" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-          </div>
-        </div>
+      <h1 class="publication-title">Rethinking genre classification with fine grained semantic clustering</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://ed-fish.github.io/" target="_blank" rel="noopener">Ed Fish</a>,</span>
+        <span class="author-block"><a href="https://www.linkedin.com/in/jonweinbren/" target="_blank" rel="noopener">Jon Weinbren</a>,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a></span>
+      </div>
+      <div class="affiliations">
+        <span>University of Surrey</span>
+      </div>
+      <p class="venue">IEEE International Conference on Image Processing (ICIP) 2021</p>
+      <div class="publication-links">
+        <a class="button" href="assets/icip21_ed_fish_rethinking_genre_classification.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
       </div>
     </div>
+  </header>
+
+  <section class="section is-tight">
+    <div class="container is-max-desktop">
+    <div class="hero-body">
+      <img src="assets/RethinkingGenre_teaser.png" alt="We expand these ‘coarse’ genre labels by identifying ‘fine-grained’ contextual relationships within the multi-modal content of videos" width="518" height="269">
+      <p class="figure-caption is-long">We expand these ‘coarse’ genre labels by identifying ‘fine-grained’ contextual relationships within the multi-modal content of videos. By leveraging pretrained ‘expert’ networks, we learn the influence of different combinations of modes for multi-label genre classification.</p>
+    </div>
   </div>
-</section>
-<!-- End youtube video -->
+  </section>
 
-
-
-
-
-
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
+  <section class="section is-band" id="abstract">
+    <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
@@ -165,83 +131,62 @@
       </div>
     </div>
   </div>
-</section>
-<!-- End paper abstract -->
+  </section>
 
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
-    <div class="hero-body">
-      <img src="assets/RethinkingGenre_Overview.png">
-      <h2 class="subtitle has-text-centered">
-        An overview of the approach. Image and audio features from movie trailers are extracted and their influence is learnt via a collaborative weighting to classify broad genres such as Action, Adventure and Sci-Fi. A self-supervised network then compares these embeddings to generate contextually appropriate sub-genres.
-      </h2>
-    </div>
-  </div>
-</section>
-<!-- End teaser video -->
-
-
-
-<!-- Paper poster -->
-
-  <section class="hero is-small is-light">
-  <div class="hero-body">
+  <section class="section" id="video">
     <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <iframe  src="assets/icip21_ed_fish_rethinking_genre_classification_POster.pdf" width="100%" height="550">
-          </iframe>
-        
+      <h2 class="title is-3">Video</h2>
+      <div class="publication-video">
+        <iframe src="https://www.youtube.com/embed/cVi7sn9IWjo" title="Video presentation: Rethinking genre classification with fine grained semantic clustering" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
       </div>
     </div>
   </section>
-<!--End paper poster -->
 
-
-<!--BibTex citation -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <h2 class="title">BibTeX</h2>
-      <pre><code>@inproceedings{Fish:ICIP:2021,
-        AUTHOR = Fish, Ed and  Weinbren, Jan and  Gilbert Andrew",
-        TITLE = "Rethinking genre classification with fine grained semantic clustering",
-        BOOKTITLE = "IEEE International Conference on Image Processing (ICIP),	2021",
-        YEAR = "2023",
-        ​}</code></pre>
-    </div>
-</section>
-<!--End BibTex citation -->
-
-Rethinking genre classification with fine grained semantic clustering
-E Fish, J Weinbren, A Gilbert
-2021 IEEE International Conference on Image Processing (ICIP), 1274-1278	11*	2021
-[Rethinking_genre](https://andrewjohngilbert.github.io/Rethinking_genre/)
-
-
-  <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-
-        </div>
-      </div>
+  <section class="section is-band">
+    <div class="container is-max-desktop">
+    <div class="hero-body">
+      <h2 class="title is-3">Method overview</h2>
+      <img src="assets/RethinkingGenre_Overview.png" alt="An overview of the approach" width="435" height="608" loading="lazy">
+      <p class="figure-caption is-long">An overview of the approach. Image and audio features from movie trailers are extracted and their influence is learnt via a collaborative weighting to classify broad genres such as Action, Adventure and Sci-Fi. A self-supervised network then compares these embeddings to generate contextually appropriate sub-genres.</p>
     </div>
   </div>
-</footer>
+  </section>
 
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+  <section class="section" id="poster">
+    <div class="container">
+      <h2 class="title is-3">Poster</h2>
+      <iframe class="document-embed" src="assets/icip21_ed_fish_rethinking_genre_classification_POster.pdf" title="Poster: Rethinking genre classification with fine grained semantic clustering" loading="lazy"></iframe>
+      <div class="publication-links">
+        <a class="button" href="assets/icip21_ed_fish_rethinking_genre_classification_POster.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Open the poster</span></a>
+      </div>
+    </div>
+  </section>
 
-    <!-- End of Statcounter Code -->
+  <section class="section is-band" id="BibTeX">
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Fish:ICIP:2021,
+  author    = {Fish, Ed and Weinbren, Jon and Gilbert, Andrew},
+  title     = {Rethinking genre classification with fine grained semantic clustering},
+  booktitle = {IEEE International Conference on Image Processing (ICIP), 2021},
+  year      = {2021}
+}</code></pre>
+      </div>
+    </div>
+  </section>
+  </main>
 
-  </body>
-  </html>
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FRethinking_genre%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FRethinking_genre%2F&amp;text=Rethinking%20genre%20classification%20with%20fine%20grained%20semantic%20clustering" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
+
+</body>
+</html>
